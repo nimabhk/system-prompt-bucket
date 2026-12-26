@@ -539,5 +539,5 @@ Made with ❤️ by **Nima Behkar** ([@nimabhk](https://github.com/nimabhk)) for
 
 **Author**: Nima Behkar  
 **Contributors**: [See all contributors](https://github.com/nimabhk/prompt-vault/graphs/contributors)  
-**License**: MIT License  
+**License**: [PolyForm Noncommercial License 1.0.0](LICENSE) (`PolyForm-Noncommercial-1.0.0`) — Required Notice: Copyright (c) 2026 Nima Behkar (https://nimabehkar.ir). Commercial use requires a separate written commercial license via [nimabehkar.ir](https://nimabehkar.ir).  
 **Version**: 1.0.0
